@@ -12,6 +12,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # برای اینکه Gradle بتواند آخرین commit را ببیند
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -29,7 +31,7 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Debug APK
+      - name: Build Debug APK (با حل خطای R و غیره)
         run: ./gradlew :app:assembleDebug --no-daemon --stacktrace
 
       - name: Upload APK Artifact
