@@ -1,0 +1,13 @@
+Afshin Forwarder 1.2.0 - آماده build
+
+قابلیت‌ها:
+- صف دائمی SMS برای ارسال ایمیل (حتی آفلاین) + retry با WorkManager
+- دریافت ایمیل با IMAP و تبدیل به SMS
+- نام: Afshin Forwarder | نسخه 1.2.0
+- آیکون موجود
+
+برای ساخت APK:
+روی سیستم خودت با Android Studio یا:
+./gradlew :app:assembleRelease
+
+خروجی: app/build/outputs/apk/release/
