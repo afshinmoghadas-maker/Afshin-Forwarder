@@ -11,11 +11,11 @@ plugins {
 aboutLibraries { collect { configPath = file("../config") } }
 
 android {
-  namespace = "io.github.sms2email.sms2email"
-  compileSdk { version = release(36) }
+namespace = "io.github.afshin.forwarder"
+compileSdk { version = release(36) }
 
   defaultConfig {
-    applicationId = "io.github.sms2email.sms2email"
+applicationId = "io.github.afshin.forwarder"
     minSdk = 23
     targetSdk = 36
     versionCode = 49
